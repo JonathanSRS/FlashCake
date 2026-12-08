@@ -6,7 +6,7 @@ import com.srs.flashcake.application.ports.out.DeletePedidoByIdOutputPort
 class DeletePedidoByIdUseCase(
     private val deletePedidoByIdOutputPort: DeletePedidoByIdOutputPort
 ): DeletePedidoByIdInputPort {
-    override fun delete(id: String){
+    override fun delete(id: Long){
         deletePedidoByIdOutputPort.delete(id)
     }
 }
