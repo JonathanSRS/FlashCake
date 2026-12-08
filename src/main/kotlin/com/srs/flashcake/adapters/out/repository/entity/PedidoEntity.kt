@@ -32,4 +32,8 @@ class PedidoEntity(
         pedido.detalhes,
         pedido.statusPedido
     )
+
+    fun toPedido() = Pedido(
+        id, item, dataRetiradaPedido, dataPedido, quantidade, detalhes, statusPedido
+    )
 }
