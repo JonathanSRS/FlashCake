@@ -7,7 +7,7 @@ import org.springframework.stereotype.Component
 class DeletePedidoByIdAdapter(
     private val pedidoRepository: PedidoRepository
 ): DeletePedidoByIdOutputPort {
-    override fun delete(id: String) {
+    override fun delete(id: Long) {
         pedidoRepository.deleteById(id)
     }
 }

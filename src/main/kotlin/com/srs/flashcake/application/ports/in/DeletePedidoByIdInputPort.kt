@@ -1,5 +1,5 @@
 package com.srs.flashcake.application.ports.`in`
 
 interface DeletePedidoByIdInputPort {
-    fun delete(id: String)
+    fun delete(id: Long)
 }
